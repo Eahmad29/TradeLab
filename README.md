@@ -1,7 +1,8 @@
 # TradeLab
 
 A desktop stock trading simulator that uses £10,000 of virtual money.
-This is an AI-generated study example for A Level Computer Science.
+
+A Level Computer Science Project.
 
 ## Features
 - Accounts with securely hashed passwords
