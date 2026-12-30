@@ -1,0 +1,4 @@
+PyQt6
+pyqtgraph
+argon2-cffi
+pytest
